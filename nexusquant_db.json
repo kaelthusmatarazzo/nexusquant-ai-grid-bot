@@ -2,24 +2,24 @@
   "meta": {
     "engine": "NexusQuant GridDB v6.1 (MEXC Positive Payoff Grid)",
     "createdAt": "2026-09-29T07:52:30.665Z",
-    "updatedAt": "2026-12-08T07:00:30.865Z",
+    "updatedAt": "2026-12-08T07:00:56.885Z",
     "totalSavedTrades": 1000,
     "recalibratedRealisticWinRate": true
   },
   "wallet": {
     "initialCapital": 100,
-    "walletBalance": 85.9494,
-    "totalProfit": -14.0506,
+    "walletBalance": 85.7284,
+    "totalProfit": -14.2716,
     "vaultBalance": 0,
     "totalWithdrawn": 0,
     "wins": 1309,
-    "losses": 588,
+    "losses": 589,
     "botStartedAt": 1790908565267,
     "dailyDate": "2026-12-08",
     "dailyStartBalance": 90.1662,
-    "dailyProfitUSD": -4.2168,
+    "dailyProfitUSD": -4.4378,
     "dailyGoalReached": false,
-    "dailyProfitPct": -4.68,
+    "dailyProfitPct": -4.92,
     "lifetimeBotStats": {
       "FETUSDT": {
         "realizedProfitUSD": -1.7781,
@@ -67,9 +67,9 @@
         "losses": 76
       },
       "SOLUSDT": {
-        "realizedProfitUSD": -5.0844,
+        "realizedProfitUSD": -5.3054,
         "wins": 341,
-        "losses": 158
+        "losses": 159
       },
       "XRPUSDT": {
         "realizedProfitUSD": -7.9457,
@@ -93,7 +93,7 @@
       }
     },
     "lifetimeBotStatsSeeded": true,
-    "safeMartingaleStep": 0
+    "safeMartingaleStep": 1
   },
   "gridConfig": {
     "botRunning": true,
@@ -109,43 +109,34 @@
     "compoundEnabled": true
   },
   "liveState": {
-    "currentPrice": 0.596,
-    "liveAnchorPrice": 0.596,
+    "currentPrice": 0.5954,
+    "liveAnchorPrice": 0.5954,
     "simOffset": 0,
     "trendMomentum": 0,
     "lastEvent": {
-      "id": "GRD-549409-OPEN",
-      "type": "entry",
-      "timestamp": 1796713038772,
-      "message": "⏳ [MEXC LIMIT • SUI/USDT] Posicionou Ordem Pendente L2 (#2🥈) SHORT (0% Maker) @ $0.5975 ➔ TP: $0.5956"
+      "id": "GRD-249922-CLOSE",
+      "type": "loss",
+      "timestamp": 1796713256881,
+      "message": "🛑 [STOP CURTO PROTEGIDO • L1+L2 (#3🥉)] SOL/USDT (L1+L2 (#3🥉)) fechou negativo @ $59.8189 | Resultado: -$0.2210 (-R$ 1.20) [Cooldown 3m Ativado]"
     },
     "prices": {
-      "BTCUSDT": 47604.6,
-      "ETHUSDT": 1452.92,
-      "BNBUSDT": 451.21,
-      "XRPUSDT": 0.7947,
-      "FETUSDT": 0.0905,
-      "DOGEUSDT": 0.04874,
-      "SOLUSDT": 59.86,
-      "AVAXUSDT": 5.699,
-      "NEARUSDT": 2.955,
-      "INJUSDT": 5.165,
-      "SUIUSDT": 0.596,
-      "SEIUSDT": 0.03186,
+      "BTCUSDT": 47542.63,
+      "ETHUSDT": 1451.41,
+      "BNBUSDT": 450.8,
+      "XRPUSDT": 0.7939,
+      "FETUSDT": 0.0904,
+      "DOGEUSDT": 0.04868,
+      "SOLUSDT": 59.8,
+      "AVAXUSDT": 5.695,
+      "NEARUSDT": 2.952,
+      "INJUSDT": 5.161,
+      "SUIUSDT": 0.5954,
+      "SEIUSDT": 0.03184,
       "WIFUSDT": 0.1238,
-      "RENDERUSDT": 1.091
+      "RENDERUSDT": 1.09
     },
     "priceHistory": {
       "BTCUSDT": [
-        47604.1,
-        47604.11,
-        47604.1,
-        47604.11,
-        47604.1,
-        47604.11,
-        47600,
-        47600.01,
-        47600,
         47600.01,
         47600,
         47600.01,
@@ -181,19 +172,18 @@
         47593.18,
         47598.67,
         47598.66,
-        47604.6
+        47604.6,
+        47604.61,
+        47585.71,
+        47581.61,
+        47578.51,
+        47564.76,
+        47562.67,
+        47555.4,
+        47555.41,
+        47542.63
       ],
       "ETHUSDT": [
-        1452.91,
-        1452.95,
-        1452.92,
-        1452.91,
-        1452.92,
-        1452.91,
-        1452.92,
-        1452.91,
-        1452.84,
-        1452.68,
         1452.67,
         1452.68,
         1452.77,
@@ -228,19 +218,19 @@
         1452.93,
         1452.92,
         1452.93,
-        1452.92
+        1452.92,
+        1452.97,
+        1452.96,
+        1452.82,
+        1452.67,
+        1452.62,
+        1452.08,
+        1451.85,
+        1451.69,
+        1451.68,
+        1451.41
       ],
       "BNBUSDT": [
-        451.21,
-        451.23,
-        451.24,
-        451.22,
-        451.24,
-        451.25,
-        451.24,
-        451.25,
-        451.24,
-        451.25,
         451.17,
         451.16,
         451.17,
@@ -275,14 +265,19 @@
         451.27,
         451.21,
         451.2,
-        451.21
+        451.21,
+        451.2,
+        451.09,
+        451.07,
+        451.02,
+        451,
+        450.97,
+        450.9,
+        450.89,
+        450.9,
+        450.8
       ],
       "XRPUSDT": [
-        0.7959,
-        0.7958,
-        0.7959,
-        0.796,
-        0.7962,
         0.7957,
         0.7955,
         0.7958,
@@ -322,10 +317,14 @@
         0.7951,
         0.7952,
         0.795,
-        0.7947
+        0.7947,
+        0.7948,
+        0.7945,
+        0.7944,
+        0.7941,
+        0.7939
       ],
       "FETUSDT": [
-        0.0905,
         0.0906,
         0.0907,
         0.0906,
@@ -369,12 +368,10 @@
         0.0904,
         0.0905,
         0.0904,
-        0.0905
+        0.0905,
+        0.0904
       ],
       "DOGEUSDT": [
-        0.04882,
-        0.04883,
-        0.04884,
         0.04886,
         0.04887,
         0.04886,
@@ -416,16 +413,12 @@
         0.04874,
         0.04875,
         0.04876,
-        0.04874
+        0.04874,
+        0.04873,
+        0.04871,
+        0.04868
       ],
       "SOLUSDT": [
-        59.97,
-        59.96,
-        59.97,
-        59.96,
-        59.97,
-        59.96,
-        59.95,
         59.96,
         59.95,
         59.94,
@@ -463,11 +456,16 @@
         59.85,
         59.86,
         59.85,
-        59.86
+        59.86,
+        59.85,
+        59.84,
+        59.83,
+        59.84,
+        59.83,
+        59.82,
+        59.8
       ],
       "AVAXUSDT": [
-        5.714,
-        5.713,
         5.714,
         5.715,
         5.712,
@@ -510,14 +508,11 @@
         5.7,
         5.701,
         5.7,
-        5.699
+        5.699,
+        5.696,
+        5.695
       ],
       "NEARUSDT": [
-        2.964,
-        2.963,
-        2.962,
-        2.963,
-        2.962,
         2.961,
         2.96,
         2.961,
@@ -557,13 +552,14 @@
         2.956,
         2.955,
         2.954,
-        2.955
+        2.955,
+        2.956,
+        2.955,
+        2.954,
+        2.953,
+        2.952
       ],
       "INJUSDT": [
-        5.175,
-        5.174,
-        5.176,
-        5.178,
         5.176,
         5.175,
         5.178,
@@ -604,15 +600,13 @@
         5.16,
         5.161,
         5.164,
-        5.165
+        5.165,
+        5.166,
+        5.163,
+        5.16,
+        5.161
       ],
       "SUIUSDT": [
-        0.5972,
-        0.5971,
-        0.5972,
-        0.5971,
-        0.5972,
-        0.5971,
         0.597,
         0.5968,
         0.5969,
@@ -651,11 +645,15 @@
         0.5959,
         0.5962,
         0.5961,
-        0.596
+        0.596,
+        0.5961,
+        0.5959,
+        0.5958,
+        0.5957,
+        0.5956,
+        0.5954
       ],
       "SEIUSDT": [
-        0.032,
-        0.03203,
         0.03201,
         0.032,
         0.03201,
@@ -698,7 +696,9 @@
         0.03189,
         0.03188,
         0.03187,
-        0.03186
+        0.03186,
+        0.03185,
+        0.03184
       ],
       "WIFUSDT": [
         0.1241,
@@ -748,7 +748,6 @@
         0.1238
       ],
       "RENDERUSDT": [
-        1.091,
         1.092,
         1.093,
         1.092,
@@ -792,35 +791,34 @@
         1.092,
         1.091,
         1.092,
-        1.091
+        1.091,
+        1.09
       ]
     },
     "botStats": {
       "SOLUSDT": {
         "symbol": "SOLUSDT",
         "pair": "SOL/USDT",
-        "realizedProfitUSD": -5.0844,
-        "realizedProfitBRL": -27.71,
-        "floatingPnlUSD": -0.155,
-        "totalBotProfitUSD": -5.2394,
+        "realizedProfitUSD": -5.3054,
+        "realizedProfitBRL": -28.91,
+        "floatingPnlUSD": 0,
+        "totalBotProfitUSD": -5.3054,
         "wins": 341,
-        "losses": 158,
+        "losses": 159,
         "winRate": 68,
-        "activeOrdersCount": 1,
-        "activeLevels": [
-          "L1+L2 (#3🥉)⚡"
-        ],
+        "activeOrdersCount": 0,
+        "activeLevels": [],
         "dynamicL1TpPct": 0.414,
         "dynamicL2TpPct": 0.322,
-        "rsi1m": 39.7
+        "rsi1m": 35.2
       },
       "SUIUSDT": {
         "symbol": "SUIUSDT",
         "pair": "SUI/USDT",
         "realizedProfitUSD": -5.7038,
         "realizedProfitBRL": -31.09,
-        "floatingPnlUSD": 0.0112,
-        "totalBotProfitUSD": -5.6926,
+        "floatingPnlUSD": 0.045,
+        "totalBotProfitUSD": -5.6588,
         "wins": 361,
         "losses": 172,
         "winRate": 68,
@@ -831,7 +829,7 @@
         ],
         "dynamicL1TpPct": 0.414,
         "dynamicL2TpPct": 0.322,
-        "rsi1m": 40.7
+        "rsi1m": 37.9
       },
       "WIFUSDT": {
         "symbol": "WIFUSDT",
@@ -863,7 +861,7 @@
         "activeLevels": [],
         "dynamicL1TpPct": 0.414,
         "dynamicL2TpPct": 0.322,
-        "rsi1m": 50
+        "rsi1m": 47.9
       },
       "DOGEUSDT": {
         "symbol": "DOGEUSDT",
@@ -879,7 +877,7 @@
         "activeLevels": [],
         "dynamicL1TpPct": 0.414,
         "dynamicL2TpPct": 0.322,
-        "rsi1m": 43.3
+        "rsi1m": 35.3
       },
       "AVAXUSDT": {
         "symbol": "AVAXUSDT",
@@ -895,7 +893,7 @@
         "activeLevels": [],
         "dynamicL1TpPct": 0.414,
         "dynamicL2TpPct": 0.322,
-        "rsi1m": 39.7
+        "rsi1m": 37.3
       },
       "INJUSDT": {
         "symbol": "INJUSDT",
@@ -911,7 +909,7 @@
         "activeLevels": [],
         "dynamicL1TpPct": 0.414,
         "dynamicL2TpPct": 0.322,
-        "rsi1m": 42.6
+        "rsi1m": 39.1
       },
       "NEARUSDT": {
         "symbol": "NEARUSDT",
@@ -943,7 +941,7 @@
         "activeLevels": [],
         "dynamicL1TpPct": 0.414,
         "dynamicL2TpPct": 0.322,
-        "rsi1m": 50
+        "rsi1m": 47.9
       },
       "SEIUSDT": {
         "symbol": "SEIUSDT",
@@ -959,7 +957,7 @@
         "activeLevels": [],
         "dynamicL1TpPct": 0.414,
         "dynamicL2TpPct": 0.322,
-        "rsi1m": 40.6
+        "rsi1m": 38.1
       },
       "XRPUSDT": {
         "symbol": "XRPUSDT",
@@ -975,15 +973,15 @@
         "activeLevels": [],
         "dynamicL1TpPct": 0.414,
         "dynamicL2TpPct": 0.322,
-        "rsi1m": 40.8
+        "rsi1m": 36.3
       },
       "ETHUSDT": {
         "symbol": "ETHUSDT",
         "pair": "ETH/USDT",
         "realizedProfitUSD": -4.1627,
         "realizedProfitBRL": -22.69,
-        "floatingPnlUSD": -0.1001,
-        "totalBotProfitUSD": -4.2628,
+        "floatingPnlUSD": -0.1699,
+        "totalBotProfitUSD": -4.3326,
         "wins": 237,
         "losses": 116,
         "winRate": 67,
@@ -993,7 +991,7 @@
         ],
         "dynamicL1TpPct": 0.414,
         "dynamicL2TpPct": 0.322,
-        "rsi1m": 50.1
+        "rsi1m": 37
       },
       "BNBUSDT": {
         "symbol": "BNBUSDT",
@@ -1009,7 +1007,7 @@
         "activeLevels": [],
         "dynamicL1TpPct": 0.414,
         "dynamicL2TpPct": 0.322,
-        "rsi1m": 50
+        "rsi1m": 37.2
       },
       "BTCUSDT": {
         "symbol": "BTCUSDT",
@@ -1025,7 +1023,7 @@
         "activeLevels": [],
         "dynamicL1TpPct": 0.414,
         "dynamicL2TpPct": 0.322,
-        "rsi1m": 50.2
+        "rsi1m": 36.1
       }
     },
     "pairCooldowns": {
@@ -1084,10 +1082,10 @@
         "lastStopAt": "2026-12-07T14:41:09.205Z"
       },
       "SOLUSDT": {
-        "pauseUntil": 1796711593886,
+        "pauseUntil": 1796713496881,
         "FlipUntil": 0,
         "blockedSide": null,
-        "lastStopAt": "2026-12-08T06:29:13.886Z"
+        "lastStopAt": "2026-12-08T07:00:56.881Z"
       },
       "XRPUSDT": {
         "pauseUntil": 1796695999672,
@@ -1121,9 +1119,9 @@
     ],
     "btcCircuitBreaker": {
       "active": false,
-      "btcDeltaPct": 0.001,
+      "btcDeltaPct": -0.121,
       "mode": "NORMAL_SAFE",
-      "label": "🛡️ Escudo BTC Normal (+0.001%)"
+      "label": "🛡️ Escudo BTC Normal (-0.121%)"
     }
   },
   "openPositions": [
@@ -1137,7 +1135,7 @@
       "margin": 4.4806,
       "leverage": 15,
       "entryPrice": 1455.087641,
-      "currentPrice": 1452.92,
+      "currentPrice": 1451.41,
       "tpPrice": 1459.1618863948,
       "slPrice": 1450.722378077,
       "tpPct": 0.28,
@@ -1152,30 +1150,6 @@
       "justMergedAt": 1796711774127
     },
     {
-      "id": "GRD-249922",
-      "pair": "SOL/USDT",
-      "symbol": "SOLUSDT",
-      "gridLevel": "L1+L2 (#3🥉)",
-      "orderStatus": "FILLED",
-      "side": "LONG",
-      "margin": 4.4636,
-      "leverage": 15,
-      "entryPrice": 59.998901000000004,
-      "currentPrice": 59.86,
-      "tpPrice": 60.1668979228,
-      "slPrice": 59.818904297,
-      "tpPct": 0.28,
-      "slPct": 0.3,
-      "dcaCount": 1,
-      "reduceOnly": false,
-      "reanchorCount": 0,
-      "trailingLocked": false,
-      "lockFloorPct": 0,
-      "openedAt": "2026-12-08T06:42:42.321Z",
-      "wasPendingLimit": true,
-      "justMergedAt": 1796712960727
-    },
-    {
       "id": "GRD-338303",
       "pair": "SUI/USDT",
       "symbol": "SUIUSDT",
@@ -1185,7 +1159,7 @@
       "margin": 2.2347,
       "leverage": 15,
       "entryPrice": 0.5962,
-      "currentPrice": 0.596,
+      "currentPrice": 0.5954,
       "tpPrice": 0.593731732,
       "slPrice": 0.59870404,
       "tpPct": 0.414,
@@ -1206,21 +1180,37 @@
       "side": "SHORT",
       "margin": 2.2347,
       "leverage": 15,
-      "entryPrice": 0.5975116399999999,
-      "currentPrice": 0.596,
-      "tpPrice": 0.5955876525191999,
+      "entryPrice": 0.59701054,
+      "currentPrice": 0.5954,
+      "tpPrice": 0.5950881660612,
       "slPrice": 0.6000211888879999,
       "tpPct": 0.322,
       "slPct": 0.42,
       "dcaCount": 0,
       "reduceOnly": false,
-      "reanchorCount": 0,
+      "reanchorCount": 1,
       "trailingLocked": false,
       "lockFloorPct": 0,
       "openedAt": "2026-12-08T06:57:18.772Z"
     }
   ],
   "trades": [
+    {
+      "id": "GRD-249922",
+      "timestamp": "2026-12-08T07:00:56.881Z",
+      "time": "07:00:56",
+      "symbol": "SOLUSDT",
+      "pair": "SOL/USDT",
+      "gridMode": "MEXC_GRID_SL",
+      "gridLevel": "L1+L2 (#3🥉)",
+      "side": "LONG",
+      "entryPrice": 59.998901000000004,
+      "exitPrice": 59.818904297,
+      "feeUSD": 0.0201,
+      "pnlUSD": -0.221,
+      "pnlBRL": -1.2045,
+      "balanceAfter": 85.73
+    },
     {
       "id": "GRD-688475",
       "timestamp": "2026-12-08T06:57:18.765Z",
@@ -17204,22 +17194,6 @@
       "pnlUSD": 0.1153,
       "pnlBRL": 0.6284,
       "balanceAfter": 97.46
-    },
-    {
-      "id": "GRD-467438",
-      "timestamp": "2026-11-18T07:47:08.878Z",
-      "time": "07:47:08",
-      "symbol": "DOGEUSDT",
-      "pair": "DOGE/USDT",
-      "gridMode": "MEXC_GRID_SL",
-      "gridLevel": "L1+L2 (#1🥇)",
-      "side": "SHORT",
-      "entryPrice": 0.05943530700000001,
-      "exitPrice": 0.059613612921,
-      "feeUSD": 0.0128,
-      "pnlUSD": -0.1411,
-      "pnlBRL": -0.769,
-      "balanceAfter": 97.35
     }
   ],
   "withdrawals": []
