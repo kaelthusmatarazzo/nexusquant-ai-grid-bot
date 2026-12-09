@@ -2,7 +2,7 @@
   "meta": {
     "engine": "NexusQuant GridDB v6.1 (MEXC Positive Payoff Grid)",
     "createdAt": "2026-09-29T07:52:30.665Z",
-    "updatedAt": "2026-12-09T00:52:43.430Z",
+    "updatedAt": "2026-12-09T00:53:09.446Z",
     "totalSavedTrades": 1000,
     "recalibratedRealisticWinRate": true
   },
@@ -120,13 +120,13 @@
       "message": "⚡ [MEXC LIMIT L2 EXECUTADA 0% TAXA] SEI/USDT absorveu recuo @ $0.0314! Novo Preço Médio colado (-0.11%): $0.0315 ➔ Alvo Lucro: +$0.17"
     },
     "prices": {
-      "BTCUSDT": 47519.34,
-      "ETHUSDT": 1433.33,
-      "BNBUSDT": 447.69,
+      "BTCUSDT": 47529.8,
+      "ETHUSDT": 1433.64,
+      "BNBUSDT": 447.72,
       "XRPUSDT": 0.7907,
       "FETUSDT": 0.0888,
-      "DOGEUSDT": 0.04866,
-      "SOLUSDT": 60.02,
+      "DOGEUSDT": 0.04867,
+      "SOLUSDT": 60.01,
       "AVAXUSDT": 5.687,
       "NEARUSDT": 2.942,
       "INJUSDT": 5.116,
@@ -137,14 +137,6 @@
     },
     "priceHistory": {
       "BTCUSDT": [
-        47519.25,
-        47524.01,
-        47510.2,
-        47508.66,
-        47510,
-        47510.01,
-        47537.51,
-        47545.87,
         47535.59,
         47535.58,
         47555.8,
@@ -181,14 +173,17 @@
         47510.04,
         47508.78,
         47518.93,
-        47519.34
+        47519.34,
+        47522.47,
+        47523.25,
+        47523.26,
+        47523.25,
+        47523.26,
+        47529.82,
+        47529.81,
+        47529.8
       ],
       "ETHUSDT": [
-        1433.74,
-        1433.58,
-        1433.59,
-        1433.67,
-        1433.68,
         1433.67,
         1433.84,
         1433.9,
@@ -228,15 +223,14 @@
         1433.02,
         1433.47,
         1433.36,
-        1433.33
+        1433.33,
+        1433.49,
+        1433.39,
+        1433.26,
+        1433.67,
+        1433.64
       ],
       "BNBUSDT": [
-        448.25,
-        448.24,
-        448.21,
-        448.2,
-        448.06,
-        448.07,
         448.06,
         448.02,
         447.98,
@@ -275,7 +269,13 @@
         447.59,
         447.69,
         447.71,
-        447.69
+        447.69,
+        447.72,
+        447.71,
+        447.7,
+        447.72,
+        447.71,
+        447.72
       ],
       "XRPUSDT": [
         0.7916,
@@ -372,7 +372,6 @@
         0.0888
       ],
       "DOGEUSDT": [
-        0.04871,
         0.04872,
         0.04871,
         0.0487,
@@ -416,13 +415,10 @@
         0.04867,
         0.04868,
         0.04867,
-        0.04866
+        0.04866,
+        0.04867
       ],
       "SOLUSDT": [
-        60.13,
-        60.11,
-        60.12,
-        60.1,
         60.08,
         60.09,
         60.08,
@@ -463,7 +459,11 @@
         60,
         60.01,
         60.04,
-        60.02
+        60.02,
+        60.03,
+        60.01,
+        60,
+        60.01
       ],
       "AVAXUSDT": [
         5.689,
@@ -608,8 +608,6 @@
       ],
       "SUIUSDT": [
         0.5925,
-        0.5924,
-        0.5925,
         0.5926,
         0.5927,
         0.5926,
@@ -648,6 +646,8 @@
         0.5919,
         0.5918,
         0.5917,
+        0.5915,
+        0.5914,
         0.5915,
         0.5914,
         0.5915,
@@ -808,9 +808,9 @@
         "winRate": 68,
         "activeOrdersCount": 0,
         "activeLevels": [],
-        "dynamicL1TpPct": 0.368,
+        "dynamicL1TpPct": 0.369,
         "dynamicL2TpPct": 0.287,
-        "rsi1m": 41.6
+        "rsi1m": 44.5
       },
       "SUIUSDT": {
         "symbol": "SUIUSDT",
@@ -993,7 +993,7 @@
         "activeLevels": [],
         "dynamicL1TpPct": 0.36,
         "dynamicL2TpPct": 0.28,
-        "rsi1m": 47
+        "rsi1m": 49.8
       },
       "BNBUSDT": {
         "symbol": "BNBUSDT",
@@ -1009,7 +1009,7 @@
         "activeLevels": [],
         "dynamicL1TpPct": 0.347,
         "dynamicL2TpPct": 0.27,
-        "rsi1m": 34.2
+        "rsi1m": 39.7
       },
       "BTCUSDT": {
         "symbol": "BTCUSDT",
@@ -1025,7 +1025,7 @@
         "activeLevels": [],
         "dynamicL1TpPct": 0.357,
         "dynamicL2TpPct": 0.277,
-        "rsi1m": 50
+        "rsi1m": 48.3
       }
     },
     "pairCooldowns": {
@@ -1121,9 +1121,9 @@
     ],
     "btcCircuitBreaker": {
       "active": false,
-      "btcDeltaPct": 0,
+      "btcDeltaPct": -0.012,
       "mode": "NORMAL_SAFE",
-      "label": "🛡️ Escudo BTC Normal (+0%)"
+      "label": "🛡️ Escudo BTC Normal (-0.012%)"
     }
   },
   "openPositions": [
